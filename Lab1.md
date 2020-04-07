@@ -1,3 +1,5 @@
+# Lab 1: Getting set up
+
 1. First step is to obtain your Cozmo robot and a carrying case. Talk to the instructor or TA if you have not yet received or picked up your Cozmo.
 
 2. Register your Cozmo on [this spreadsheet]() by entering your name, student ID, and the tag number at the bottom of your Cozmo (e.g. RA1021). The TA will verify that you have done this. You will be responsible for keeping the Cozmo safe and return it at the end of the quarter.
