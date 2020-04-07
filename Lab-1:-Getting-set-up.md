@@ -2,7 +2,7 @@
 
 1. First step is to obtain your Cozmo robot and a carrying case. Talk to the instructor or TA if you have not yet received or picked up your Cozmo.
 
-2. Register your Cozmo on [this spreadsheet]() by entering your name, student ID, and the tag number at the bottom of your Cozmo (e.g. RA1021). The TA will verify that you have done this. You will be responsible for keeping the Cozmo safe and return it at the end of the quarter.
+2. Register your Cozmo on [this spreadsheet](https://docs.google.com/spreadsheets/d/1VVeiiEwAY59kbViXHM6uox6Szd4JarSyrcNtPIF-uTE/edit?usp=sharing) by entering your name, student ID, and the tag number at the bottom of your Cozmo (e.g. RA1021). The TA will verify that you have done this. You will be responsible for keeping the Cozmo safe and return it at the end of the quarter.
 
 ![Picture showing the Allen School tag underneath a Cozmo](pictures/cozmo_tag.png)
 
