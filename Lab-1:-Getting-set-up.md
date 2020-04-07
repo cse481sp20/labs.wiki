@@ -6,7 +6,7 @@
 
 ![Picture showing the Allen School tag underneath a Cozmo](pictures/cozmo_tag.png)
 
-3. Read the Cozmo SDK introduction [here](https://developer.anki.com/blog/learn/tutorial/getting-started-with-the-cozmo-sdk/) to prepare your hardware setup. You will need a laptop and a mobile device connected to the laptop via USB. At this point, we also recommend connecting your Cozmo charger to your laptop or other power supply and charging it.
+3. Read the Cozmo SDK introduction [here](https://developer.anki.com/blog/learn/tutorial/getting-started-with-the-cozmo-sdk/index.html) to prepare your hardware setup. You will need a laptop and a mobile device connected to the laptop via USB. At this point, we also recommend connecting your Cozmo charger to your laptop or other power supply and charging it.
 
 4. Install the Cozmo app on your mobile device and launch it. Follow instructions to turn on your Cozmo and connect it to your phone via WiFi. Once connected explore the app and interact with Cozmo for about five minutes and have fun!
 
