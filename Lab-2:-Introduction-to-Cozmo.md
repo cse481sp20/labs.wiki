@@ -8,7 +8,7 @@ This lab will explore the basic sensing and actuation capabilities of the Cozmo 
 * `08_animation.py`: Use your web search skills to discover and play at least one more animation.
 * `09_cube_lights`: Can you get the lights to flash?
 
-2. Next you will get a better sense of the robot's camera and built in computer vision capabilities, by running and inspecting the sample programs under the 03_vision/ folder, specifically:
+2. Next you will get a better sense of the robot's camera and built in computer vision capabilities, by running and inspecting the sample programs under the `03_vision/` folder, specifically:
 * `02_face_follower.py`
 * `03_annotate.py`
 * `04_exposure.py`
