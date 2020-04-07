@@ -1,5 +1,3 @@
-# Lab 2: Introduction to Cozmo
-
 This lab will explore the basic sensing and actuation capabilities of the Cozmo robot.
 
 1. At the end of Lab 1 you were able to modify and run the "hello world" Python program (`01_basics/01_hello_world.py`) that made the Cozmo say something. Next, you will run a number of other existing example programs, inspect the code to understand how it works, and modify the code to explore and better understand the robot's capabilities. We recommend going through all of the examples if you would like to refresh your Python skills, but you can also skip to the following ones. Note that you might need to install additional Python or Cosmo libraries along the way.
