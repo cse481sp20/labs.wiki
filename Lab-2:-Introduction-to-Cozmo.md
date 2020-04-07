@@ -12,4 +12,5 @@ This lab will explore the basic sensing and actuation capabilities of the Cozmo 
 * `02_face_follower.py`
 * `03_annotate.py`
 * `04_exposure.py`
+
 You can use the last one to choose good fixed camera settings (exposure and gain) given the current lighting conditions, which will be useful for the next lab.
