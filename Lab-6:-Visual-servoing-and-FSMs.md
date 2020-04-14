@@ -2,7 +2,7 @@ In this lab you will integrate the visual perception capabilities you developed 
 
 ***
 
-**Step 1:**  You will make Cozmo follow a ball. If you have not already done so in Lab 4, find a ball and a space with clean background, such as a box you can place the Cozmo into. You will use the ball recognition algorithm you developed in Lab 4 to find the ball in Cozmo’s camera image. If necessary, update your find_ball() function for the new setting you are working in.
+**Step 1:**  You will make Cozmo follow a ball. If you have not already done so in Lab 4, find a ball and a space with clean background, such as a box you can place the Cozmo into. You will use the ball recognition algorithm you developed in Lab 4 to find the ball in Cozmo’s camera image. If necessary, update your `find_ball()` function for the new setting you are working in.
 
 You are provided the following file to assist with this part of the lab: 
 * `goto_ball.py` – this is the main file where you will enter your solution. When Cozmo runs, the code will open a viewer that will display the robot’s camera data. Two viewer annotators are provided, `BatteryAnnotator()` and `BallAnnotator()`, that display the battery and ball information, respectively. Feel free to add your own annotators if you find that helpful. The main functionality of the code resides in `run()` which you should extend to have the robot look around for and go to the ball. Make sure you can execute this Python script and make sure your ball detector is working.
