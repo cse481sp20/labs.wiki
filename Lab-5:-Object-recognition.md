@@ -8,7 +8,8 @@ In this lab you will practice using supervised learning to train an object recog
 
 We provide an image dataset containing grayscale images taken by the robot. The dataset contains 8 types of images, corresponding to either one of the seven symbols or the "none" category for pictures not containing any symbol (just a picture of an empty arena, cube or wall). Each of the symbols is flanked by vertical bars on the left and right, as can be seen in the picture. These can be used to locate the symbol in an image if needed.
 
-<img src="pictures/cozmo_symbols.png" width="200" alt="An example image collected by Cozmo.">
+<img src="pictures/cozmo_symbols.png" width="250" alt="An example image collected by Cozmo.">
+
 
 We recommend using [`scikit-image`](http://scikit-image.org/docs/dev/install.html) and [`scikit-learn`](http://scikit-learn.org/stable/install.html) libraries. If you do not have prior experience with these tools, we recommend reading through:
 * "Getting Started" and "A crash course on Numpy for images" section of the `scikit-image` user guide
