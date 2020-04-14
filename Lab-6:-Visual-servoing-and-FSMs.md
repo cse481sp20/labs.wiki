@@ -12,7 +12,7 @@ You will complete the code to enable the robot to find, move to, and hit the bal
 * Move-to: The robot moves toward the ball as long as it is in view, goes back to search if it looses the ball.
 * Hit: When the ball is close enough, the robot moves its arm to hit the ball and goes back to search.
 
-There are a variety of behaviors you can program to have the robot search, including rotating in place or driving around randomly. The hit can be an existing Cozmo animation or lifting/lowering of the arm. Feel free to integrate animations, sounds and the display into your code. Make a video demonstrating the robot's ball-following behavior, making sure all states (Search, Move to, Hit) are shown.
+There are a variety of behaviors you can program for Search, including rotating in place or driving around randomly. The Move-to should be done with visual servoing, i.e. adjusting the relative speed of the two wheels to center the object in the robot's image. The Hit can be an existing Cozmo animation or lifting/lowering of the arm. Feel free to integrate animations, sounds and the display into your code. Make a video demonstrating the robot's ball-following behavior, making sure all states (Search, Move to, Hit) are shown.
 
 ***
 
@@ -22,4 +22,4 @@ Choose three of the cards that your classifier is trained to recognize. In respo
 
 Make sure that your program is robust to occasional false alarms by looking at recognition results over a certain time window, rather than reacting to the detection at every time step.
 
-To complete this part of the lab, make a short video that demonstrates the robot's reaction to three different cards.
+To complete this part of the lab, make a video that demonstrates the robot's reaction to three different cards.
