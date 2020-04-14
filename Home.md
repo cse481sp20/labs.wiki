@@ -4,3 +4,8 @@ Here is a list of labs organized by week of the quarter.
 * [Lab 1: Getting set up](https://github.com/cse481sp20/labs/wiki/Lab-1:-Getting-set-up)
 * [Lab 2: Introduction to Cozmo](https://github.com/cse481sp20/labs/wiki/Lab-2:-Introduction-to-Cozmo)
 * [Lab 3: Braitenberg Cozmo](https://github.com/cse481sp20/labs/wiki/Lab-3:-Braitenberg-Cozmo)
+
+## Week 3 (April 14)
+* [Lab 4: Ball detection]()
+* [Lab 5: Object recognition]()
+* [Lab 6: Visual servoing and FSMs]()
