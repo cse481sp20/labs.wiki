@@ -13,7 +13,7 @@ We recommend using [`scikit-image`](http://scikit-image.org/docs/dev/install.htm
 For both `scikit-image` and `scikit-learn`, you are not restricted to only using methods covered in class; you can use the entire functionality of both libraries.
 
 ![Seven symbols that the Cozmo will try to recognize in images.](pictures/symbols.png)
-![An example image collected by Cozmo.](pictures/cozmo_symbols.png | width=200)
+<img src="pictures/cozmo_symbols.png" width="200" alt="An example image collected by Cozmo.">
 
 ***
 
