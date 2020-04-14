@@ -12,6 +12,9 @@ We recommend using [`scikit-image`](http://scikit-image.org/docs/dev/install.htm
 
 For both `scikit-image` and `scikit-learn`, you are not restricted to only using methods covered in class; you can use the entire functionality of both libraries.
 
+![Seven symbols that the Cozmo will try to recognize in images.](pictures/symbols.png)
+![An example image collected by Cozmo.](pictures/cozmo_symbol.png)
+
 ***
 
 **Step 2:** Under the `lab5/` directory, you are provided with the following files:
