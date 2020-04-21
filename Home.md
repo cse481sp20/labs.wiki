@@ -9,3 +9,6 @@ Here is a list of labs organized by week of the quarter.
 * [Lab 4: Ball detection](https://github.com/cse481sp20/labs/wiki/Lab-4:-Ball-detection)
 * [Lab 5: Object recognition](https://github.com/cse481sp20/labs/wiki/Lab-5:-Object-recognition)
 * [Lab 6: Visual servoing and FSMs](https://github.com/cse481sp20/labs/wiki/Lab-6:-Visual-servoing-and-FSMs)
+
+## Week 4 (April 21)
+* [Lab 7: Pose transforms](https://github.com/cse481sp20/labs/wiki/Lab-7:-Pose-Transforms)
