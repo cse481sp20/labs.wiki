@@ -11,4 +11,4 @@ Here is a list of labs organized by week of the quarter.
 * [Lab 6: Visual servoing and FSMs](https://github.com/cse481sp20/labs/wiki/Lab-6:-Visual-servoing-and-FSMs)
 
 ## Week 4 (April 21)
-* [Lab 7: Pose transforms](https://github.com/cse481sp20/labs/wiki/Lab-7:-Pose-Transforms)
+* [Lab 7: Pose transforms and Navigation](https://github.com/cse481sp20/labs/wiki/Lab-7:-Pose-Transforms-and-Navigation)
