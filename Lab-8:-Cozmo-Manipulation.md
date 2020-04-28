@@ -8,7 +8,8 @@ In this lab you will make Cozmo manipulate an everyday object, using a combinati
 
 Modifications can be done with simple materials you find in your environment such as paper, tape, LEGOs, clay, among others. You are also welcome to take advantage of prototyping tools, such as a 3D printer, you have access to. Ensure that no permanent modifications are made to the Cozmo at this point (we might allow it for projects later). Two examples for picking up a pill bottle are shown below. Experiment with different designs by manually trying to lift the object to find the best option.
 
-IMAGE
+![Cozmo with manipulator modification](pictures/manipulator_modification.jpg)
+![Cozmo manipulating a modified object](pictures/object_modification.jpg)
 
 Next you will design two robot actions to (1) pick up and (2) place/drop/release the objects with each of the two strategies (i.e. four actions total). You do not need to implement object perception capabilities for this lab; you can assume that the robot and the object start at the same initial relative pose before the action is executed. As in Lab 7, the action can be open-loop, it does not need to use perception to check or monitor the effect of the action. In addition to the two strategies, you can make assumptions about environmental constraints--for example, you can assume the object is in front of a wall when it is being picked up so that your action could take advantage of the wall. Or you can assume the object is being dropped off the table rather than being placed onto the table. Make a video of the robot performing all four actions successfully. Make sure all your modifications can be seen clearly in the video and all your assumptions are listed.
 
@@ -16,7 +17,7 @@ Next you will design two robot actions to (1) pick up and (2) place/drop/release
 
 **Step 2:** Next you will make Cozmo manipulate an object without picking it up, by pushing it on the surface. You can use the same object as in Step 1 if appropriate, but you can also choose a different object making sure it can be easily pushed on the surface that you operate Cozmo and will not easily tip over. You can use one or both of the modification strategies to enable or simplify this task--for example you can stick a soft heavy platform below your object so it slides better and it is more stable; or you can add side panels to Cozmo's fork lift so it can better control the object, as in the image below. 
 
-IMAGE
+![Cozmo with side panels for pushing object](pictures/panels.jpg)
 
 Next you will write a program that transports the object to a given target position (you can ignore orientation of the object). You can assume that the object starts at (0,0) and the robot starts a fixed relative pose facing the object--you might want to mark these poses on the surface. 
 
