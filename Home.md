@@ -12,3 +12,6 @@ Here is a list of labs organized by week of the quarter.
 
 ## Week 4 (April 21)
 * [Lab 7: Pose transforms and Navigation](https://github.com/cse481sp20/labs/wiki/Lab-7:-Pose-Transforms-and-Navigation)
+
+## Week 5 (April 28)
+* [Lab 8: Cozmo Manipulation](https://github.com/cse481sp20/labs/wiki/Lab-8:-Cozmo-Manipulation)
