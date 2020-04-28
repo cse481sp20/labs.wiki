@@ -18,10 +18,12 @@ Next you will design two robot actions to (1) pick up and (2) place/drop/release
 
 IMAGE
 
-Next you will write a program that transports the object to a given target pose. You can assume that the object starts at (0,0,0) and the robot starts a fixed relative pose--you might want to mark these poses on the surface. 
+Next you will write a program that transports the object to a given target position (you can ignore orientation of the object). You can assume that the object starts at (0,0) and the robot starts a fixed relative pose facing the object--you might want to mark these poses on the surface. 
 
-Depending on your setup, you might not need to implement any object perception for this lab. However, if you feel that keeping track of the object will be necessary you can use custom object markers with Cozmo which you can print and attach to your objects; see [cozmo.objects.CustomObjectMarkers](http://cozmosdk.anki.com/docs/generated/cozmo.objects.html#cozmo.objects.CustomObjectMarkers).
+Depending on your setup, you might not need to implement any object perception for this lab. However, if you feel that keeping track of the object will be necessary, you can use custom markers that you can print and attach to your objects; see [cozmo.objects.CustomObjectMarkers](http://cozmosdk.anki.com/docs/generated/cozmo.objects.html#cozmo.objects.CustomObjectMarkers). You can also use other perception capabilities you implemented earlier in the quarter.
 
-Your program should first make the robot get in contact with the object 
+Your program should first make the robot get in contact with the object. It should then execute a sequence of movements to bring the object to a specified goal. If your robot motions directly translated into object motions, you could simply make the robot navigate to the a pose relative to the specified object target. However, in non-prehensile manipulation the robot motion might not fully transfer to the object. Hence you need to model how robot movements translate to object movements and you might want to use an alternative navigation strategy. For example:
+* You can move the object using only straight line pushes by making the robot move around the object to change the direction of the push.
+* Using side panels as in the picture above, you can use a combination of straight line pushes, where the robot movements are translated to the object, and in-place rotations, where the object moves only once it touches the opposite panel and rotates around a particular point afterwards.
 
-
+Your program needs to be able to take arbitrary target poses and move the object there. Choose two different target poses that are at least 10cm away from the starting pose and mark them on the surface. Measure their (x, y) position and run your program for both positions. The final pose does not have to be exact, try to make sure it is within a 2cm radius from the target. Make a video of the robot successfully transporting the object to the two targets.
